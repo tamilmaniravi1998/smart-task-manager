@@ -1,0 +1,170 @@
+/* =======================
+   Global Styles & Body
+======================= */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f0f4f8;
+}
+.center-container h1 {
+  font-size: 36px;
+  background: linear-gradient(90deg, #1abc9c, #16a085);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.center-container p {
+  font-size: 18px;
+  color: #2c3e50;
+  margin-top: 10px;
+}
+
+
+/* =======================
+   Center container
+======================= */
+.center-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  flex-direction: column;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  position: relative;
+}
+
+/* Floating shapes */
+.center-container::before,
+.center-container::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.center-container::before {
+  width: 200px;
+  height: 200px;
+  background: rgba(255,255,255,0.2);
+  top: -50px;
+  left: -50px;
+  filter: blur(60px);
+}
+
+.center-container::after {
+  width: 300px;
+  height: 300px;
+  background: rgba(255,255,255,0.15);
+  bottom: -100px;
+  right: -100px;
+  filter: blur(80px);
+}
+
+/* =======================
+   Form & Tasks Cards
+======================= */
+.form-container,
+.tasks-container {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  z-index: 1;
+  transition: all 0.4s ease-in-out;
+}
+
+.form-container:hover,
+.tasks-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+/* =======================
+   Headings
+======================= */
+h1, h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+/* =======================
+   Inputs
+======================= */
+input, textarea {
+  width: 100%;
+  padding: 15px 18px;
+  margin-top: 15px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #1abc9c;
+  box-shadow: 0 0 8px #1abc9c;
+  outline: none;
+}
+
+/* =======================
+   Buttons
+======================= */
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  background: linear-gradient(90deg, #1abc9c, #16a085);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #16a085, #1abc9c);
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* =======================
+   Task List
+======================= */
+.tasks-container ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.tasks-container li {
+  background: #f0f4f8;
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #2c3e50;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* =======================
+   Responsive
+======================= */
+@media (max-width: 600px) {
+  .form-container,
+  .tasks-container {
+    max-width: 90%;
+    padding: 2rem;
+  }
+}
